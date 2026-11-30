@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import SocialIcon from './social-icon';
 
 const navigation = [
   ['Home', '/'],
@@ -9,9 +10,9 @@ const navigation = [
 ];
 
 const socials = [
-  ['Instagram', 'https://www.instagram.com/styly.tn/', 'IG'],
-  ['TikTok', 'https://www.tiktok.com/@stylyapp', 'TT'],
-  ['LinkedIn', 'https://www.linkedin.com/company/styly', 'IN'],
+  ['Instagram', 'https://www.instagram.com/styly.tn/'],
+  ['TikTok', 'https://www.tiktok.com/@stylyapp'],
+  ['Facebook', 'https://www.facebook.com/profile.php?id=61577133732622'],
 ];
 
 export default function SiteFooter() {
@@ -42,7 +43,7 @@ export default function SiteFooter() {
             </p>
 
             <div className="mt-7 flex gap-3">
-              {socials.map(([label, href, code]) => (
+              {socials.map(([label, href]) => (
                 <a
                   key={label}
                   href={href}
@@ -51,7 +52,7 @@ export default function SiteFooter() {
                   aria-label={label}
                   className="grid size-10 place-items-center rounded-xl border border-white/15 bg-white/[0.05] text-xs font-bold tracking-wider text-white/85 transition hover:-translate-y-0.5 hover:border-[#ff4f76] hover:bg-[#ff4f76]/20 hover:text-white"
                 >
-                  {code}
+                  <SocialIcon name={label} />
                 </a>
               ))}
             </div>
