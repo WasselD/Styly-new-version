@@ -36,7 +36,6 @@ A modern Next.js App Router redesign of **Styly** (Personal Style Assistant), bu
 - `/how-it-work` — How It Works
 - `/service` — For Brands / Services
 - `/contact` — Contact
-- `/create-account` — Create Account
 - `/api/contact` — Rate-limited Contact API (`POST`)
 
 ---

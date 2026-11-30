@@ -115,7 +115,7 @@ export default function HomePage() {
               >
                 <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
                   <Link
-                    href="/create-account"
+                    href="/contact"
                     className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#ff4f76] to-[#ff8438] px-7 py-3.5 text-xs font-bold uppercase tracking-[0.08em] text-white shadow-xl shadow-[#ff4f76]/25 transition hover:shadow-2xl hover:shadow-[#ff4f76]/40"
                   >
                     Start your style profile <span aria-hidden="true">→</span>

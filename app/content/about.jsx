@@ -27,8 +27,7 @@ const values = [
 
 const team = [
   ['ceo-pic.png', 'Soumaya Sebai', 'Founder & CEO'],
-  ['cto.png', 'Wassel Dridi', 'Technology & Architecture'],
-  ['Scto.png', 'Mohamed Amine Rzeigui', 'Product & Engineering'],
+  ['wassel-dridi.png', 'Wassel Dridi', 'UX/UI Designer & Full Stack Developer'],
 ];
 
 export default function AboutPage() {
@@ -162,7 +161,7 @@ export default function AboutPage() {
 
       {/* Team Section */}
       <section className="bg-dot-dark bg-[#0d0b0c] py-20 text-white sm:py-28">
-        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+        <div className="mx-auto max-w-5xl px-5 lg:px-8">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#ff8438]">
@@ -173,12 +172,11 @@ export default function AboutPage() {
               </h2>
             </div>
             <p className="max-w-md font-medium text-white/65">
-              A dedicated team combining fashion sensibility with cutting-edge
-              engineering to make personal style effortless.
+              Thoughtful design that makes personal style feel effortless.
             </p>
           </div>
 
-          <StaggerGroup className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <StaggerGroup className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2">
             {team.map(([photo, name, role]) => (
               <StaggerItem key={name}>
                 <article className="group overflow-hidden rounded-[2.25rem] border border-white/10 bg-[#161214] transition duration-300 hover:-translate-y-1.5 hover:border-[#ff4f76]/40">

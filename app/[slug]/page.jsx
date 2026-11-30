@@ -4,7 +4,6 @@ import AboutPage from '../content/about';
 import ContactPage from '../content/contact';
 import HowItWorkPage from '../content/how-it-work';
 import ServicePage from '../content/service';
-import CreateAccountPage from '../content/create-account';
 
 const pages = {
   home: {
@@ -34,12 +33,6 @@ const pages = {
     title: 'Styly Services',
     description:
       'Explore Styly packages and find the right personal styling experience.',
-  },
-  'create-account': {
-    component: CreateAccountPage,
-    title: 'Create Your Styly Account',
-    description:
-      'Create an account and start discovering your personal style.',
   },
 };
 
